@@ -20,7 +20,7 @@
   [技术复盘](https://github.com/joyboy-type/MuseLens/blob/main/docs/PROJECT_STORY_CN.md)
 
 <a href="https://sinbaby-muselens.ms.show">
-  <img src="https://raw.githubusercontent.com/joyboy-type/MuseLens/main/docs/images/muselens-demo.gif"
+  <img src="https://raw.githubusercontent.com/joyboy-type/MuseLens/main/docs/assets/launch/muselens-demo.gif"
        alt="MuseLens 在线演示" width="900">
 </a>
 
@@ -29,4 +29,3 @@
 - 构建能够端到端落地的 AI 应用，而不是只停留在 Notebook；
 - 用可复现指标决定模型、索引和部署方案；
 - 持续补齐后端、前端、测试、容器化和云端交付能力。
-
